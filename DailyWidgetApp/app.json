@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "DailyWidgetApp",
+    "slug": "dailywidgetapp",
+    "version": "1.0.0",
+    "scheme": "dailywidgetapp",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "The app accesses your photos to let you share your daily moment.",
+          "cameraPermission": "The app accesses your camera to let you take photos."
+        }
+      ],
+      "expo-secure-store"
+    ],
+    "ios": {
+      "bundleIdentifier": "com.konduskarsuyash.DailyPeek",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.konduskarsuyash.DailyPeek",
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "extra": {
+      "eas": {
+        "projectId": "1b5d1900-42d0-4721-933f-8807cff93a39"
+      }
+    }
+  }
+}
